@@ -130,3 +130,7 @@ For support, please:
 1. Check the documentation
 2. Open an issue
 3. Contact the maintainers
+
+## Local input files
+
+Use your own resume and the job description through the application upload interface. Personal resume PDFs and temporary files are kept outside version control.

@@ -1,0 +1,8 @@
+
+
+# Local configuration and generated files
+data/*resume*.pdf
+data/*Resume*.pdf
+temp_resume.pdf
+temp_job_description.txt
+uploads/
